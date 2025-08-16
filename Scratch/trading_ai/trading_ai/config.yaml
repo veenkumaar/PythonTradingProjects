@@ -1,0 +1,14 @@
+# Pipeline configuration example
+features:
+  use_regime: true
+  lag_returns: [2, 3, 5, 10]
+  vol_windows: [5, 10, 20]
+model:
+  type: baseline_random_forest
+  calibrate: true
+  optimize_threshold: true
+  random_state: 42
+backtest:
+  fee_bps: 1.0
+portfolio:
+  max_gross_leverage: 1.0

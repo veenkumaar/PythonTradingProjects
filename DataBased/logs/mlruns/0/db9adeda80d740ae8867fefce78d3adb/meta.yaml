@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/developer/Documents/test/logs/mlruns/0/db9adeda80d740ae8867fefce78d3adb/artifacts
+end_time: 1755342951595
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: db9adeda80d740ae8867fefce78d3adb
+run_name: rf_regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1755342951551
+status: 3
+tags: []
+user_id: developer

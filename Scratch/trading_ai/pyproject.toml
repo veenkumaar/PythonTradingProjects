@@ -1,0 +1,23 @@
+[project]
+name = "trading-ai"
+version = "0.1.0"
+description = "Foundational, extensible trading AI framework (data ingestion, features, models, backtesting)."
+authors = [ { name = "You" } ]
+requires-python = ">=3.11"
+dependencies = [
+  "pandas>=2.2.0",
+  "numpy>=1.26.0",
+  "scikit-learn>=1.4.0",
+  "yfinance>=0.2.40",
+  "ta>=0.10.2",
+  "matplotlib>=3.8.0",
+  "plotly>=5.20.0",
+  "pydantic>=2.7.0"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.2.0", "black>=24.0.0", "ruff>=0.5.0", "ipykernel", "python-binance>=1.0.19", "PyYAML>=6.0.0"]
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"

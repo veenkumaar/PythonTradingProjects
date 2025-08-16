@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+python-dotenv
+joblib
+matplotlib
+seaborn
+shap
+pytest
+mlflow
+fastapi
+uvicorn
+finta
+mt5

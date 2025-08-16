@@ -1,0 +1,29 @@
+{
+  "end": "2024-01-01",
+  "feature_config": {
+    "features": {
+      "lag_returns": [
+        2,
+        3,
+        5,
+        10
+      ],
+      "use_regime": true,
+      "vol_windows": [
+        5,
+        10,
+        20
+      ]
+    }
+  },
+  "feature_hash": "3964c39e1a0a",
+  "metrics": {
+    "ann_return": 0.08775896493759583,
+    "ann_vol": 0.2903456425120477,
+    "cum_return": 0.16869562593507514,
+    "max_drawdown": 0.2667138483769936,
+    "sharpe": 0.30225686935857604
+  },
+  "start": "2022-01-01",
+  "symbol": "AAPL"
+}
